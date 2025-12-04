@@ -1,0 +1,58 @@
+.game{
+    height: 10vh;
+    background-color: black;
+    color: #fff;
+    font-family: cursive;
+    border-radius: 1rem;
+    /* text-align: center; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.choices{
+    height: 50vh;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
+img{
+    height: 80%;
+    width: 20%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+img:hover{
+   border: 10px solid;
+      cursor: pointer;
+}
+.score{
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+}
+.score>div{
+    margin-left: 30px;
+      font-family: "Honk", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+*{
+    text-align: center;
+}
+.message{
+    margin: 20px;
+    height: 5vh;
+    /* background-color: black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.message>h1{
+    color: #fff;
+    background-color: black;
+    padding: 15px;
+    border-radius: 1rem;
+      font-family: "Fontdiner Swanky", serif;
+  font-weight: 400;
+  font-style: normal;
+}
