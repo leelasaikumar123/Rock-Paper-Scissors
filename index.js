@@ -43,7 +43,7 @@ function optionSelect(event) {
     document.querySelector(".score>.myscore>h1").innerText = userScore;
     document.querySelector(".score>.computerscore>h1").innerText =
       computerScore;
-    message.innerText = "computer choose paper";
+    message.innerText = "computer choose scissors";
     message.style.backgroundColor = "red";
   } else if (userChoice === "scissors" && ComChoice === "rock") {
     computerScore++;
